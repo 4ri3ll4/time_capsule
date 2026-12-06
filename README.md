@@ -1,17 +1,40 @@
-# time_capsule
+# Time Capsule
 
-A new Flutter project.
+**Preserve today for tomorrow.** A secure digital vault where friends and family can seal messages, photos, and voice notes to be opened on a specific future date.
 
-## Getting Started
+## Download
+[Download the latest APK](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME/releases/latest)
 
-This project is a starting point for a Flutter application.
+## Features
+- **Secure Authentication:** Create an account and log in.
+- **Time-Locked Vaults:** Set a specific date and time in the future for a capsule to unlock.
+- **Friend Search:** Find other users by their unique display name.
+- **Rich Memories:** Add text, photos (via Cloudinary), and voice notes to your memories.
+- **Memory Wall:** Once unlocked, view a beautiful scrapbook of everyone's memories.
+- **Social Interactions:** Like and comment on memories inside the unlocked vault.
+- **Privacy First:** Firebase Security Rules ensure a capsule is strictly locked until the timer runs out.
+- **Dark Mode:** Toggle between the elegant light and dark themes.
+- **Smart Notifications:** Get a local push notification when a capsule is ready to open.
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
+| Login | Dashboard | Memory Wall |
+|:---:|:---:|:---:|
+| <img src="screenshots/login.png" width="250"> | <img src="screenshots/home.png" width="250"> | <img src="screenshots/memory.png" width="250"> |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How it is built
+- **Frontend:** Flutter & Dart
+- **State Management:** Provider (4-layer architecture: models, repositories, state, screens)
+- **Backend:** Firebase Authentication & Cloud Firestore
+- **Storage:** Cloudinary (Photos and Audio)
+- **Local Notifications:** `flutter_local_notifications`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it yourself
+1. Clone the repository.
+2. Run `flutter pub get`.
+3. Set up a Firebase project and add your `google-services.json` to `android/app/`.
+4. Enable Email/Password authentication and Firestore in production mode.
+5. Publish the Firestore Security Rules (found in the repository).
+6. Run `flutter run`.
+
+## Author
+**[RUREBWAYIRE AMPOZE Ariella]** - [27640]
